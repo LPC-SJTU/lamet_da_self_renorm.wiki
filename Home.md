@@ -10,9 +10,13 @@ One-state fit
 
 ## Continuum Limit
 
+a = 0.06 fm, 0.09 fm, 0.12 fm
+
 ## Extrapolation and Fourier Transform
 
 ## Inverse Matching
 
 ## Large Momentum Limit
+
+Pz = 1.29 GeV, 1.72 GeV, 2.15 GeV
 
